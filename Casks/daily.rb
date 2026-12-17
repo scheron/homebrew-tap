@@ -1,6 +1,6 @@
 cask "daily" do
-  version "0.44.0"
-  sha256 "1871a8264dea5e02a01df8be6603333f638a68bf831b531ea8c7652e83809113"
+  version "0.44.1"
+  sha256 "771c88c982328c86c9ad8d677e50ed53407068820892aacf0eacce4d9633da38"
 
   url "https://github.com/scheron/Daily/releases/download/v#{version}/Daily-#{version}-mac.dmg"
   name "Daily"
